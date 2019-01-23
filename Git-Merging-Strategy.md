@@ -1,7 +1,7 @@
 ## Pull from dev branch
 _Assuming you have poodl cloned on your computer with the dev branch and the master branch_
 * Switch to dev `git checkout dev`
-* Pull from github `git pull origin dev`
+* Pull from github `git pull origin dev`  
 Now your local dev branch is up to date with githubs
 
 ## Branch off of dev with your new branch
