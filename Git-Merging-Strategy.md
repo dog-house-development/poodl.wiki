@@ -39,4 +39,4 @@ If you are still working on the branch and created a pull request so that it can
 _Example:_ `WIP: PDL-44 Take the dog for a walk`
 
 ## Merge pull request into dev
-Once your pull request has been reviewed by 2 others, you may merge it into the `dev` branch
+Once your pull request has been reviewed and approved by 2 other people, you may merge it into the `dev` branch
