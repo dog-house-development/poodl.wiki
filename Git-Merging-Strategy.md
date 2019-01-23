@@ -6,6 +6,8 @@
 * [Create a pull request](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy#create-a-pull-request)
 * [Merge pull request](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy#merge-pull-request-into-dev)
 
+![Git merging strategy](https://i.imgur.com/s3RYYaB.png)
+
 ## Pull from dev branch
 _Assuming you have poodl cloned on your computer with the dev branch and the master branch_
 * Switch to dev `git checkout dev`
