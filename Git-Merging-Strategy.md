@@ -1,10 +1,18 @@
+### Index
+* [Pull from dev](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy#pull-from-dev-branch)
+* [Branch off dev](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy#branch-off-of-dev)
+* [Commit changes](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy#commit-your-changes)
+* [Push to GitHub](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy#push-to-a-new-branch)
+* [Create a pull request](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy#create-a-pull-request)
+* [Merge pull request](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy#merge-pull-request-into-dev)
+
 ## Pull from dev branch
 _Assuming you have poodl cloned on your computer with the dev branch and the master branch_
 * Switch to dev `git checkout dev`
 * Pull from github `git pull origin dev`  
 Now your local dev branch is up to date with githubs
 
-## Branch off of dev with your new branch
+## Branch off of dev
 _On branch `dev`_
 * Create a new branch and switch to it  
 `git checkout -b <branch-name>`  
