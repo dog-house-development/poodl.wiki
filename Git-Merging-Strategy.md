@@ -8,7 +8,7 @@ Now your local dev branch is up to date with githubs
 _On branch `dev`_
 * Create a new branch and switch to it  
 `git checkout -b <branch-name>`  
-Branches should be named in the following way  
+* Branches should be named in the following way  
 `PDL-<zenhub-ticket-number>_<2-3 word description of ticket>`  
 _Example:_ `PDL-44_walk_dog`
 
