@@ -22,6 +22,9 @@ _Ask Karl for further commit message requirements/guidlines_
 
 For larger tickets, commit as you finish sections, and use the same ticket number at the beginning, but describe the commit as the section that you just completed  
 `git commit -m "PDL-<ticket #> <description of changes>`
+_Example:_ `git commit -m "PDL-44 Take dog to corner"`  
+`git commit -m "PDL-44 Make dog poop"`
+'git commit -m "PDL-44 Take dog back home"`
 
 ## Push to a new branch
 _On the branch that you made your changes_  
