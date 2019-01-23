@@ -27,7 +27,7 @@ Example:
 `git commit -m "PDL-44 Take dog to corner"`  
 * _do some more work_  
 `git commit -m "PDL-44 Make dog poop"`  
-* _finish the ticket_
+* _finish the ticket_  
 `git commit -m "PDL-44 Take dog back home"`
 
 ## Push to a new branch
