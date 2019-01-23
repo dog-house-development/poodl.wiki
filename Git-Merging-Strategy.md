@@ -6,31 +6,31 @@ Now your local dev branch is up to date with githubs
 
 ## Branch off of dev with your new branch
 _On branch `dev`_
-* Create a new branch and switch to it 
-`git checkout -b <branch-name>`
-Branches should be named in the following way
-`PDL-<zenhub-ticket-number>_<2-3 word description of ticket>`
+* Create a new branch and switch to it  
+`git checkout -b <branch-name>`  
+Branches should be named in the following way  
+`PDL-<zenhub-ticket-number>_<2-3 word description of ticket>`  
 _Example:_ `PDL-44_walk_dog`
 
 ## Commit your changes
-Once you have finished working on your ticket, commit your changes 
-_(small tickets where only one commit is necessary)_
-`git add .`
-`git commit -m "PDL-<ticket number> <short descripiton>`
-_Example:_ `git commit -m "PDL-44 Take the dog for a walk around the block"`
-_Ask Karl for further commit message requirements/guidlines_
+Once you have finished working on your ticket, commit your changes  
+_(small tickets where only one commit is necessary)_  
+`git add .`  
+`git commit -m "PDL-<ticket number> <short descripiton>`  
+_Example:_ `git commit -m "PDL-44 Take the dog for a walk around the block"`  
+_Ask Karl for further commit message requirements/guidlines_  
 
 For larger tickets, commit as you finish sections, and use the same ticket number at the beginning, but describe the commit as the section that you just completed
 `git commit -m "PDL-<ticket #> <description of changes>`
 
 ## Push to a new branch
 _On the branch that you made your changes_
-Push to a new branch that is named the same as your local branch
+* Push to a new branch that is named the same as your local branch
 `git push origin PDL-<ticket #>_<ticket description>`
 _Example:_ `git push origin PDL-44_walk_dog`
 
 ## Create a pull request 
-Once your branch has passed the pipeline, create a pull request
+* Once your branch has passed the pipeline, create a pull request
 The title of your pull request should reflect the ticket number and the description, very similar to your commit message
 `PDL-<ticket #> <Description>`
 _Example:_ `PDL-44 Take the dog for a walk`
