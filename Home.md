@@ -1,8 +1,11 @@
 Welcome to the poodl wiki!
 
 # What is poodl?
-poodl is a web application created for Software Engineering Applications at Montana State University (ESOF423). The goal of this application is created to help automate processes at the Belgrade Senior Center.
+poodl is a web application created for Software Engineering Applications at Montana State University (ESOF423). This application was created to help automate processes necessary at the Belgrade Senior Center currently done on paper. The goal of poodl is to replace expensive, complicated and robust Senior Center Management services that currently exist, providing only the necessary features needed to meet a smaller senior center's needs.
 
+From a management perspective, poodl allows a senior center to manage member profiles, track activities that members check into, as well as manage what activities are available to members. poodl also allows senior centers to export reports using the data collected from membership info and activities.
+
+From a user perspective, poodl provides a simplistic interface and user-friendly navigation that allows even the most inexperienced computer user to register for senior center activities. 
 **Helpful links:**
 * [Google Drive](https://drive.google.com/drive/folders/1JZL21IniGzUD91cXRXiBby-PnPd_olUC?usp=sharing)
 * [Git Merging Strategy](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy)
