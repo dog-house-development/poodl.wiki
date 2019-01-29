@@ -10,4 +10,5 @@ JSON Format:
 {"firstName":"Hot","lastName":"Dog"}
 **We will most likely be adding swagger so stay tuned**
 # Writing an API
+# Connection to the front-end
 ## Creating new Schema
