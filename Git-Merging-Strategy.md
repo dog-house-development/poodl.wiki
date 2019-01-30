@@ -52,9 +52,11 @@ _Example:_ `git push origin walk-dog`
 Once your branch has passed the pipeline, **create a pull request**  
 
 The title of your pull request can be default name that github gives you, or you can make it a little more descriptive.
-_Example:_ `Take the Dog for a Walk'
 
-If you are still working on the branch and created a pull request so that it can be reviewed, add the prefix `WIP:` to be sure it isn't merged  
+_Example:_ `Take the Dog for a Walk`
+
+If you are still working on the branch and created a pull request so that it can be reviewed, add the prefix `WIP:` to be sure it isn't merged. 
+ 
 _Example:_ `WIP: Take the dog for a walk`
 
 The description of the pull request should include some explanation of what this pull request will do. Also add `Closes #issue-number` to the description so that the issue will be automatically closed.
