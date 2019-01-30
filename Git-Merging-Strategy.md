@@ -61,5 +61,7 @@ _Example:_ `WIP: Take the dog for a walk`
 
 The description of the pull request should include some explanation of what this pull request will do. Also add `Closes #issue-number` to the description so that the issue will be automatically closed.
 
+_See: [Closing issues using keywords](https://help.github.com/articles/closing-issues-using-keywords/)_
+
 ## Merge pull request into dev
 Once your pull request has been reviewed and approved by 2 other people, you may merge it into the `dev` branch.
