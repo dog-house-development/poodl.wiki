@@ -29,7 +29,7 @@ _(small tickets where only one commit is necessary)_
 * Commit `git commit -m "<ticket number> <short descripiton>`  
 _Example:_ `git commit -m "44 Take the dog for a walk around the block"`  
 
-_Ask Karl for further commit message requirements/guidlines_  
+_See [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)_
 
 For larger tickets, commit as you finish sections, and use the same ticket number at the beginning, but describe the commit as the section that you just completed  
 `git commit -m "<ticket #> <description of changes>`  
@@ -57,6 +57,8 @@ _Example:_ `44 Take the dog for a walk`
 
 If you are still working on the branch and created a pull request so that it can be reviewed, add the prefix `WIP:` to be sure it isn't merged  
 _Example:_ `WIP: 44 Take the dog for a walk`
+
+The description of the pull request should include some explanation of what this pull request will do. Also add `Closes #issue-number` to the description so that the issue will be automatically closed.`
 
 ## Merge pull request into dev
 Once your pull request has been reviewed and approved by 2 other people, you may merge it into the `dev` branch
