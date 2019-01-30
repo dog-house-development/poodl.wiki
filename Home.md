@@ -6,6 +6,7 @@ poodl is a web application created for Software Engineering Applications at Mont
 From a management perspective, poodl allows a senior center to manage member profiles, track activities that members check into, as well as manage what activities are available to members. poodl also allows senior centers to export reports using the data collected from membership info and activities.
 
 From a user perspective, poodl provides a simplistic interface and user-friendly navigation that allows even the most inexperienced computer user to register for senior center activities. 
+
 **Helpful links:**
 * [Google Drive](https://drive.google.com/drive/folders/1JZL21IniGzUD91cXRXiBby-PnPd_olUC?usp=sharing)
 * [Git Merging Strategy](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy)
