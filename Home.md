@@ -10,5 +10,8 @@ From a user perspective, poodl provides a simplistic interface and user-friendly
 # [Git Merging Strategy](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy)
 Our guidelines to create new feature branches, make commits to them, create pull requests, and finally merge them into dev (our default branch).
 
+# [Backend Development Guide](Backend-Development-Guide)
+Information on developing the backend of our project.
+
 # [Google Drive](https://drive.google.com/drive/folders/1JZL21IniGzUD91cXRXiBby-PnPd_olUC?usp=sharing)
-Here you can find our shared google drive that include misc. files about the project.
+Our shared google drive that include misc. files about the project.
