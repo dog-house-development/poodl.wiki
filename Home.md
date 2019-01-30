@@ -7,6 +7,8 @@ From a management perspective, poodl allows a senior center to manage member pro
 
 From a user perspective, poodl provides a simplistic interface and user-friendly navigation that allows even the most inexperienced computer user to register for senior center activities. 
 
-**Helpful links:**
-* [Google Drive](https://drive.google.com/drive/folders/1JZL21IniGzUD91cXRXiBby-PnPd_olUC?usp=sharing)
-* [Git Merging Strategy](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy)
+# [Git Merging Strategy](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy)
+Our guidelines to create new feature branches, make commits to them, create pull requests, and finally merge them into dev (our default branch).
+
+# [Google Drive](https://drive.google.com/drive/folders/1JZL21IniGzUD91cXRXiBby-PnPd_olUC?usp=sharing)
+Here you can find our shared google drive that include misc. files about the project.
