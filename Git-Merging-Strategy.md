@@ -63,5 +63,9 @@ The description of the pull request should include some explanation of what this
 
 _See: [Closing issues using keywords](https://help.github.com/articles/closing-issues-using-keywords/)_
 
+Then, link the pull request to the issue that you are closing with ZenHub.
+
+_See [Linking Pull Requests to Issues](https://www.zenhub.com/blog/github-issue-pull-request-linking/)_
+
 ## Merge pull request into dev
 Once your pull request has been reviewed and approved by 2 other people, you may merge it into the `dev` branch.
