@@ -16,7 +16,19 @@ We use [our ZenHub boards](https://app.zenhub.com/workspaces/poodl-5c489dd618676
 Milestones in GitHub represent each of our sprints. Our sprint length is two weeks. Each sprint is named generically `Sprint 0, Sprint 1` etc. Having each of our milestones as a sprint allows us to generate [our ZenHub burn down charts](https://app.zenhub.com/workspaces/poodl-5c489dd618676310d6667d99/reports?report=burndown&milestoneId=3996792). However, this only is generated for each sprint and not for the span of our project. That is where releases come in!
 
 # Releases
+## ZenHub Releases
 ZenHub allows you to assign issues to releases. We assign every issue in our project to our only release: `Final Release` Having this release allows us to generate [our ZenHub release report](https://app.zenhub.com/workspaces/poodl-5c489dd618676310d6667d99/reports?report=release&release=5c4e2d380c48b719f602ac12). This is a chart showing how much we have completed of our full Scrum project. In Scrum we also need to define our product backlog items which we represent as ZenHub epics.
+
+## GitHub Releases
+GitHub releases also known as tags are a way to mark specific points in the commit history. Every time we create a pull request to merge dev into master we will make a release marking that point in history. Our versioning system during a sprint will be `v<sprint number>.<release in the sprint>`
+
+_Example:_ Our first release tag is `v0.1` marking the first release in Sprint 0.
+
+For the final release in the sprint we will increment the sprint number by 1.
+
+_Example:_ The final release of Sprint 0 will be `v1.0` marking the complete Zero Feature Release.
+
+When making the release make a descriptive title explaining what this release is. In the description it should be clear why the release was necessary.
 
 # Epics
 Epics in Zenhub are essentially issues with other issues attached to them. We represent our product backlog items as Epics. We define these items as a general goal that takes multiple issues to complete. Our epics consists of our organized version of [the customer's product backlog](https://docs.google.com/spreadsheets/d/1Niju8daB_hehsAQgJ0GApVScs6eULxWTnXa1f4avv7U/edit?usp=sharing). When you initially create an epic, you must assign it to the `Final Release`. If you are not going to immediately create issues that are part of the epic you must give the epic a story point estimate.
