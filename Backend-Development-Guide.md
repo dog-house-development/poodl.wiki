@@ -10,5 +10,13 @@ JSON Format:
 {"firstName":"Hot","lastName":"Dog"}
 **We will most likely be adding swagger so stay tuned**
 # Writing an API
+All APIs will be written in server.js until a refactor in the near future.
+We are using a REST system. Start all apis with router.get/post/put/delete 
+To establish new models in the database add a new model in the models folder.
+A better organizational system will be established in the future.
 # Connection to the front-end
+Use a fetch command to call apis from the front end. Fill the fetch command with api path starting /api/*.
+Also include {} filled with info liek method, body, header, etc.
+Use a .then to map the response
 ## Creating new Schema
+There has not been a standardized model system yet.
