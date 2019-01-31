@@ -44,4 +44,14 @@ When someone starts to work on an issue they will move it to the **Tasks In Prog
 
 > **Tasks In Progress** is where we put any issue that someone is currently working on. This way we know who is doing what and if we are managing our time well.
 
+Once you are finished working on an issue you will create a pull request to merge your changes into the `dev` branch.
+
+# Pull Requests
+When you open a pull request (PR) you should:
+1. Assign yourself to the PR. This way we can easily see who opened the pull request on ZenHub.
+1. Add the other team members as reviewers. This will send them a notification on slack asking them to review your work.
+1. Assign the PR to the current milestone.
+1. Add the **Final Release** to the PR.
+
+The `dev` and `master` branches are protected on GitHub meaning they have [rules attached to them](https://github.com/dog-house-development/poodl/settings/branches). In order to merge a branch into `dev` you must have at least 1 approving review. When we are ready to deploy a new release to `master` someone will create a merge request called `Merge dev into master`. This pull request must have at least 2 approving reviews.
 
