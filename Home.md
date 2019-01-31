@@ -7,6 +7,9 @@ From a management perspective, poodl allows a senior center to manage member pro
 
 From a user perspective, poodl provides a simplistic interface and user-friendly navigation that allows even the most inexperienced computer user to register for senior center activities. 
 
+# [User Documentation](User-Documentation) 
+Documentation for the users of poodl.
+
 # [Git Merging Strategy](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy)
 Our guidelines to create new feature branches, make commits to them, create pull requests, and finally merge them into dev (our default branch).
 
