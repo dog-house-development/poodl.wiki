@@ -48,7 +48,7 @@ Push to a new remote branch that is named the same as your local branch
 `git push origin <local branch name>`  
 _Example:_ `git push origin walk-dog`  
 
-Make sure that it passes CI on [Travis](https://travis-ci.org/dog-house-development/poodl)
+Make sure that it passes CI on [Travis](https://travis-ci.org/dog-house-development/poodl) before proceeding
 
 ## Create a pull request 
 Once your branch has passed the pipeline, **create a pull request**  
