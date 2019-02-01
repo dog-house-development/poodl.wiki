@@ -20,3 +20,7 @@ Also include {} filled with info liek method, body, header, etc.
 Use a .then to map the response
 ## Creating new Schema
 There has not been a standardized model system yet.
+
+One thing that I know is that you must include the timestamps in the schema which automatically adds a created at and updated at field.
+
+naming properties: use camelCase or underscores_?
