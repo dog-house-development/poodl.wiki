@@ -13,3 +13,6 @@ Learn redux from the creator [here](https://egghead.io/courses/getting-started-w
 
 ## Axios
 Learn axios [here](https://medium.com/codingthesmartway-com-blog/getting-started-with-axios-166cb0035237).
+
+## Restful API
+Learn [REST API](https://www.restapitutorial.com/).
