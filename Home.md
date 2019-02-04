@@ -19,5 +19,8 @@ Rules and information on using ZenHub for our Scrum process.
 ## [Backend Development Guide](Backend-Development-Guide)
 Information on developing the backend of our project.
 
+## [Tools](Tools)
+The frameworks, tools, libraries, packages etc. that we use.
+
 ## [Google Drive](https://drive.google.com/drive/folders/1JZL21IniGzUD91cXRXiBby-PnPd_olUC?usp=sharing)
 Our shared google drive that include misc. files about the project.
