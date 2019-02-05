@@ -1,5 +1,6 @@
 Tools that we use in our project.
 
+# Programming
 ## MERN Stack
 MERN is our base framework for the project.
 
@@ -36,3 +37,14 @@ Learn [REST API](https://www.restapitutorial.com/).
 > MongoDB is a cross-platform document-oriented database program. Classified as a NoSQL database program, MongoDB uses JSON-like documents with schemata.
 
 Learn [MongoDB](https://www.tutorialspoint.com/mongodb/).
+
+# Deployment and Testing
+## Heroku
+
+## Travis-CI
+
+# Agile
+## ZenHub
+
+# Communication
+## Slack
