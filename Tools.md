@@ -40,11 +40,21 @@ Learn [MongoDB](https://www.tutorialspoint.com/mongodb/).
 
 # Deployment and Testing
 ## Heroku
+> Heroku is a platform as a service (PaaS) that enables developers to build, run, and operate applications entirely in the cloud. -heroku.com
+
+Our web application is hosted at and automatically deployed from our master branch to Heroku. Email us at doghousedevelop@gmail.com to be added as a contributor. 
 
 ## Travis-CI
+>Travis CI is a hosted, distributed continuous integration service used to build and test software projects hosted at GitHub. -Wikipedia
+
+We use Travis as our automated pipeline. It currently builds our project and runs unit tests.
 
 # Agile
 ## ZenHub
+> ZenHub is agile project management within GitHub. Add powerful tracking, planning and reporting features to GitHub! -zenhub.com
+
+See how we use ZenHub for our project management [here](Workflow).
 
 # Communication
 ## Slack
+We use slack for any project related communication. Email us at doghousedevelop@gmail.com to be added to our slack channel.
