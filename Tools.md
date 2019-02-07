@@ -38,11 +38,16 @@ Learn [REST API](https://www.restapitutorial.com/).
 
 Learn [MongoDB](https://www.tutorialspoint.com/mongodb/).
 
-# Deployment and Testing
+# Deployment, Database, and Testing
 ## Heroku
 > Heroku is a platform as a service (PaaS) that enables developers to build, run, and operate applications entirely in the cloud. -heroku.com
 
 Our web application is hosted at and automatically deployed from our master branch to Heroku. Email us at doghousedevelop@gmail.com to be added as a contributor. 
+
+## mLab
+> mLab is a fully managed cloud database service that hosts MongoDB databases. -Wikipedia
+
+We use mLab to host poodl's database. We have a team account on mLab, join our [Slack](#slack) to get access to the account for development purposes.
 
 ## Travis-CI
 >Travis CI is a hosted, distributed continuous integration service used to build and test software projects hosted at GitHub. -Wikipedia
