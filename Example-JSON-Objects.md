@@ -1,29 +1,22 @@
 MEMBER:
 {
-	"firstName": "Jake",
-            "lastName": "Peralta",
-            "email": "NINENINE@gmail.com",
+	"firstName": "Charles",
+            "lastName": "Boile",
+            "email": "SpecialDiet2@gmail.com",
             "address": "Brooklyn 99",
-            "membershipDate": "Frever",
-            "renewalDate": "Today"
-}
-
-{
-	"firstName": "Amy",
-            "lastName": "Santiago",
-            "email": "SpecialDiet@gmail.com",
-            "address": "Brooklyn 99",
+            "seniorCenter": "Nice little place",
             "membershipDate": "Frever",
             "renewalDate": "Today",
             "specialDiet": ["fish", "chicken nuggets"]
 }
 
-ADMINS: //THIS WILL BE CHANGED SOON
+ADMINS:
 {
 	"name": "NAME",
-            "email": "EMAIL@email.com",
+            "email": "EMAIL4@email.com",
             "password": "PASSWORD",
-            "password2": "PASSWORD"
+            "password2": "PASSWORD",
+            "seniorCenter": "test center"
 }
 
 SENIOR CENTERS:
@@ -36,8 +29,4 @@ SENIOR CENTERS:
 }
 
 VOLUNTEERS:
-{
-	"firstName": "FIRSTNAME",
-            "lastName": "LASTNAME",
-            "email": "EMAIL@email.com"
-}
+{ "firstName": "FIRSTNAME", "lastName": "LASTNAME", "email": "EMAIL@email.com", "seniorCenter": "center" }
