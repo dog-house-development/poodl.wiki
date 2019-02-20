@@ -1,32 +1,40 @@
+This is example data for sending post API calls to the database. You can also just add these in mlab itself.
+```json
 MEMBER:
 {
 	"firstName": "Charles",
-            "lastName": "Boile",
-            "email": "SpecialDiet2@gmail.com",
-            "address": "Brooklyn 99",
-            "seniorCenter": "Nice little place",
-            "membershipDate": "Frever",
-            "renewalDate": "Today",
-            "specialDiet": ["fish", "chicken nuggets"]
+	"lastName": "Boile",
+	"email": "SpecialDiet2@gmail.com",
+	"address": "Brooklyn 99",
+	"seniorCenter": "Nice little place",
+	"membershipDate": "Frever",
+	"renewalDate": "Today",
+	"specialDiet": ["fish", "chicken nuggets"]
 }
 
 ADMINS:
 {
 	"name": "NAME",
-            "email": "EMAIL4@email.com",
-            "password": "PASSWORD",
-            "password2": "PASSWORD",
-            "seniorCenter": "test center"
+	"email": "EMAIL4@email.com",
+	"password": "PASSWORD",
+	"password2": "PASSWORD",
+	"seniorCenter": "test center"
 }
 
-SENIOR CENTERS:
+SENIOR CENTER:
 {
 	"name": "NAME",
-            "email": "EMAIL@email.com",
-            "address": "ADDRESS",
-            "phone": "PHONE",
-            "operationHours": "HOURS"
+	"email": "EMAIL@email.com",
+	"address": "ADDRESS",
+	"phone": "PHONE",
+	"operationHours": "HOURS"
 }
 
-VOLUNTEERS:
-{ "firstName": "FIRSTNAME", "lastName": "LASTNAME", "email": "EMAIL@email.com", "seniorCenter": "center" }
+VOLUNTEER:
+{ 
+	"firstName": "FIRSTNAME", 
+	"lastName": "LASTNAME", 
+	"email": "EMAIL@email.com", 
+	"seniorCenter": "center" 
+}
+```
