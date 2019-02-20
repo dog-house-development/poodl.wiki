@@ -18,6 +18,8 @@ NOTE: Many example json objects for any model can be found on another page of th
 }
 ```
 
+See [example json objects](Example-JSON-Objects).
+
 **We will most likely be adding swagger so stay tuned.**
 # Writing an API
 All APIs will be written in server.js until a refactor in the near future.
