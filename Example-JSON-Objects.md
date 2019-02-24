@@ -37,4 +37,14 @@ VOLUNTEER:
 	"email": "EMAIL@email.com", 
 	"seniorCenter": "center" 
 }
+ACTIVITY/SERVICE
+{
+	"name":"ice climbing",
+	"times":"10AM-12PM",
+	"dates":"Saturday",
+	"admins":"Bill",
+	"volunteers":"Sandy",
+	"members":"Peepsuuu",
+	"seniorCenter":"The one around the corner"
+}
 ```
