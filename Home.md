@@ -11,7 +11,7 @@ From a user perspective, Poodl provides a simplistic interface and user-friendly
 Documentation for the users of Poodl.
 
 ## [Developer Documentation](Developer-Documentation)
-Documentation for the developers of Poodl.
+Documentation for the developers of Poodl. Information on our merging strategy, tools, backend development, and workflow.
 
 ## [Google Drive](https://drive.google.com/drive/folders/1JZL21IniGzUD91cXRXiBby-PnPd_olUC?usp=sharing)
 Our shared google drive that include misc. files about the project.
