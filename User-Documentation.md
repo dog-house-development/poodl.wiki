@@ -32,6 +32,7 @@ In order to see a list of registered admin accounts, you have to go to the Admin
 In order to see a list of all members, you have to go to the Members page.<br />
 1.) Ensure you are logged in and on the dashboard page.<br />
 2.) Select "Members" from the top of the list on the page.<br />
+
 **View a Specific Member**
 to view a specific member, you have to select them from the list on the Members page.<br />
 1.) Ensure you are logged in and on the members page.<br />
