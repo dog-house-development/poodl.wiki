@@ -32,21 +32,20 @@ In order to see a list of registered admin accounts, you have to go to the Admin
 In order to see a list of all members, you have to go to the Members page.<br />
 1.) Ensure you are logged in and on the dashboard page.<br />
 2.) Select "Members" from the top of the list on the page.<br />
-
-          **View a Specific Member**
-          to view a specific member, you have to select them from the list on the Members page.<br />
-          1.) Ensure you are logged in and on the members page.<br />
-          2.) Select "View" next to the member you would like to see the details of.<br />
+**View a Specific Member**
+to view a specific member, you have to select them from the list on the Members page.<br />
+1.) Ensure you are logged in and on the members page.<br />
+2.) Select "View" next to the member you would like to see the details of.<br />
 
 ### View Volunteers
 In order to see a list of volunteers, you have to go to the Volunteers page.<br />
 1.) Ensure you are logged in and on the dashboard page.<br />
 2.) Select "Volunteers" from the top of the list on the page.<br />
 
-          **View a Specific Volunteer**
-          to view a specific volunteer, you have to select them from the list on the Volunteers page.<br />
-          1.) Ensure you are logged in and on the volunteers page.<br />
-          2.) Select "View" next to the member you would like to see the details of.<br />
+**View a Specific Volunteer**
+to view a specific volunteer, you have to select them from the list on the Volunteers page.<br />
+1.) Ensure you are logged in and on the volunteers page.<br />
+2.) Select "View" next to the member you would like to see the details of.<br />
 
 
 #More features to come in future releases.
