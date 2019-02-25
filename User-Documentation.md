@@ -19,33 +19,34 @@ In order to use poodl you must have an account and log in. To register for an ac
 
 # Dashboard
 The dashboard is the primary hub that contains available features for users.<br />
-## Go To Dashboard
+### Go To Dashboard
 1.) Ensure you are logged in to an account.<br />
 2.) Click the "DASHBOARD" button in the top right of the page.<br />
 
-## View Admins
+### View Admins
 In order to see a list of registered admin accounts, you have to go to the Admins page.<br />
 1.) Ensure you are logged in and on the dashboard page.<br />
 2.) Select "Admins" from the top of the list on the page.<br />
 
-## View Members
+### View Members
 In order to see a list of all members, you have to go to the Members page.<br />
 1.) Ensure you are logged in and on the dashboard page.<br />
 2.) Select "Members" from the top of the list on the page.<br />
 
-### View a Specific Member
-to view a specific member, you have to select them from the list on the Members page.<br />
-1.) Ensure you are logged in and on the members page.<br />
-2.) Select "View" next to the member you would like to see the details of.<br />
+          **View a Specific Member**
+          to view a specific member, you have to select them from the list on the Members page.<br />
+          1.) Ensure you are logged in and on the members page.<br />
+          2.) Select "View" next to the member you would like to see the details of.<br />
 
-## View Volunteers
+### View Volunteers
 In order to see a list of volunteers, you have to go to the Volunteers page.<br />
 1.) Ensure you are logged in and on the dashboard page.<br />
 2.) Select "Volunteers" from the top of the list on the page.<br />
-### View a Specific Volunteer
-to view a specific volunteer, you have to select them from the list on the Volunteers page.<br />
-1.) Ensure you are logged in and on the volunteers page.<br />
-2.) Select "View" next to the member you would like to see the details of.<br />
+
+          **View a Specific Volunteer**
+          to view a specific volunteer, you have to select them from the list on the Volunteers page.<br />
+          1.) Ensure you are logged in and on the volunteers page.<br />
+          2.) Select "View" next to the member you would like to see the details of.<br />
 
 
 #More features to come in future releases.
