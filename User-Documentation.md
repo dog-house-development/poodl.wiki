@@ -17,7 +17,7 @@ In order to use poodl you must have an account and log in. To register for an ac
 2. Enter your account e-mail, and password in the appropriate fields of the login page.
 4. Click the purple "Log In" button to submit and log in.
 
-#Dashboard
+# Dashboard
 The dashboard is the primary hub that contains available features for users.
 ## Go To Dashboard
 1.) Ensure you are logged in to an account.
