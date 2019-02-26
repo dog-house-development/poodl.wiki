@@ -7,7 +7,6 @@ MEMBER:
 	"email": "SpecialDiet2@gmail.com",
 	"address": "Brooklyn 99",
 	"seniorCenter": "Nice little place",
-	"membershipDate": "Frever",
 	"renewalDate": "Today",
 	"specialDiet": ["fish", "chicken nuggets"]
 }
