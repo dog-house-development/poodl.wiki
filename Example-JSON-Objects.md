@@ -10,7 +10,7 @@ MEMBER:
 	"renewalDate": "Today",
 	"specialDiet": ["fish", "chicken nuggets"]
 }
-
+sorry peter i just realized i broke this for testing an api call. I changed it for pasting into mlab
 ADMINS:
 {
 	"firstName": "FIRST_NAME",
