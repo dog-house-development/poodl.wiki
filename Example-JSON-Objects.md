@@ -6,7 +6,7 @@ MEMBER:
 	"lastName": "Boile",
 	"email": "SpecialDiet2@gmail.com",
 	"address": "Brooklyn 99",
-	"seniorCenter": "Nice little place",
+	"seniorCenter": "123",
 	"renewalDate": "Today",
 	"specialDiet": ["fish", "chicken nuggets"]
 }
@@ -18,7 +18,7 @@ ADMINS:
 	"email": "EMAIL4@email.com",
 	"password": "PASSWORD",
 	"password2": "PASSWORD",
-	"seniorCenter": "test center",
+	"seniorCenter": "123",
 	"superAdmin": "true"
 }
 
@@ -36,7 +36,7 @@ VOLUNTEER:
 	"firstName": "FIRSTNAME", 
 	"lastName": "LASTNAME", 
 	"email": "EMAIL@email.com", 
-	"seniorCenter": "center" 
+	"seniorCenter": "123" 
 }
 ACTIVITY/SERVICE
 {
@@ -46,6 +46,6 @@ ACTIVITY/SERVICE
 	"admins":"Bill",
 	"volunteers":"Sandy",
 	"members":"Peepsuuu",
-	"seniorCenter":"The one around the corner"
+	"seniorCenter":"123"
 }
 ```
