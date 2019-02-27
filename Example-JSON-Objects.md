@@ -13,11 +13,13 @@ MEMBER:
 
 ADMINS:
 {
-	"name": "NAME",
+	"firstName": "FIRST_NAME",
+        "lastName": "LAST_NAME",
 	"email": "EMAIL4@email.com",
 	"password": "PASSWORD",
 	"password2": "PASSWORD",
-	"seniorCenter": "test center"
+	"seniorCenter": "test center",
+	"superAdmin": "true"
 }
 
 SENIOR CENTER:
