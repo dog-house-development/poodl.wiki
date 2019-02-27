@@ -16,8 +16,7 @@ ADMINS:
 	"firstName": "FIRST_NAME",
 	"lastName": "LAST_NAME",
 	"email": "EMAIL4@email.com",
-	"password": "PASSWORD",
-	"password2": "PASSWORD",
+	"password": "(https://www.browserling.com/tools/bcrypt) with 10 rounds",
 	"seniorCenter": "123",
 	"superAdmin": "true"
 }
