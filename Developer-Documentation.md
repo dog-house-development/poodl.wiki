@@ -9,3 +9,6 @@ Information on developing the backend of our project.
 
 ## [Tools](Tools)
 The frameworks, tools, libraries, packages etc. that we use.
+
+## Software Architecture and Design
+See our UML diagrams for our APIs and our react components in our [google drive](https://drive.google.com/open?id=1-3K-NyA1hP26xbzE3b6eYrX_69ry1fY9).
