@@ -4,8 +4,11 @@ Our guidelines to create new feature branches, make commits to them, create pull
 ## [Workflow](Workflow)
 Rules and information on using ZenHub for our Scrum process.
 
-## [Backend Development Guide](Backend-Development-Guide)
-Information on developing the backend of our project.
+## [Back End Development Guide](Backend-Development-Guide)
+Information on developing the back end of our project.
+
+## [Front End Development Guide](Front-End-Development-Guide)
+Information on developing the front end of our project.
 
 ## [Tools](Tools)
 The frameworks, tools, libraries, packages etc. that we use.
