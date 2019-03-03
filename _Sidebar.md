@@ -1,4 +1,4 @@
-Poodl Wiki Directory
+Poodl Wiki
 ---
 - [Home](Home)
 - [User Documentation](User-Documentation) 
