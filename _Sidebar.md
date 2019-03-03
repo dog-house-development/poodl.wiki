@@ -1,3 +1,4 @@
+- [Home](Home)
 - [User Documentation](User-Documentation) 
 - [Developer Documentation](Developer-Documentation)
   - [Git Merging Strategy](Git-Merging-Strategy)
