@@ -40,11 +40,13 @@ VOLUNTEER:
 ACTIVITY/SERVICE
 {
 	"name":"ice climbing",
-	"times":"10AM-12PM",
-	"dates":"Saturday",
+	"time":"10AM-12PM",
+        "duration":"2 Hours"
+	"date":"Saturday",
 	"admins":"Bill",
 	"volunteers":"Sandy",
 	"members":"Peepsuuu",
-	"seniorCenter":"123"
+	"seniorCenter":"123",
+        "maxCapacity":"15"
 }
 ```
