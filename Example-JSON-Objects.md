@@ -41,7 +41,7 @@ ACTIVITY/SERVICE
 {
 	"name":"ice climbing",
 	"time":"10AM-12PM",
-        "duration":"2 Hours"
+        "duration":"2 Hours",
 	"date":"Saturday",
 	"admins":"Bill",
 	"volunteers":"Sandy",
