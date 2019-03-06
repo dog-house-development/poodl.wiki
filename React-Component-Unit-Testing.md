@@ -55,3 +55,35 @@ describe('render', () => {
 ```
 
 Tests for methods should be very descriptive of what they are testing.
+
+## Testing Return Value
+
+To test the return value of a method, we can expect it to equal something.
+
+```javascript
+expect(instance.getPartyTime()).toEqual('It's party time!');
+```
+
+> You must make sure to use `.toEqual` when testing the return value rather than `.toBe` because `.toBe` is checking to see if they are the exact same object, not whether they are equal or not.
+
+## Testing a state change
+
+To test a `setState()` call, you cannot test the state directly, you have to test the `setState` call
+
+```javascript
+// bad
+expect(instance.state).toEqual()
+//good
+expect(instance.setState).toHaveBeenCalledWith({ party: true });
+```
+
+## Other ways to test things
+
+```javascript
+// number of times a function has been called
+expect(thing).toHaveBeenCalledTimes(2);
+// to be null
+expect(thing).toBeNull()
+// not to be something
+expect(thing).not.toEqual()
+```
