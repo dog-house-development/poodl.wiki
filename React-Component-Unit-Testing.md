@@ -61,7 +61,7 @@ Tests for methods should be very descriptive of what they are testing.
 To test the return value of a method, we can expect it to equal something.
 
 ```javascript
-expect(instance.getPartyTime()).toEqual('It's party time!');
+expect(instance.getPartyTime()).toEqual('It is party time!');
 ```
 
 > You must make sure to use `.toEqual` when testing the return value rather than `.toBe` because `.toBe` is checking to see if they are the exact same object, not whether they are equal or not.
@@ -75,6 +75,19 @@ To test a `setState()` call, you cannot test the state directly, you have to tes
 expect(instance.state).toEqual()
 //good
 expect(instance.setState).toHaveBeenCalledWith({ party: true });
+```
+
+## Testing on different props or application state
+
+If you need to test something that would be affected by the props being different, call `setInstanceAndWrapper` at the top of your test
+
+```javascript
+it('should be different with different props', () => {
+    // change just the props
+    setInstanceAndWrapper({ myPropChange: 'I changed it' });
+    // change the app state
+    setInstanceAndWrapper({}, { myStateChange: 'I changed it' });
+});
 ```
 
 ## Other ways to test things
