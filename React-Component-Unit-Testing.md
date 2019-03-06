@@ -36,7 +36,9 @@ This function is called before each test is run to set the environment for the t
 
 ## Creating a new test
 
-When creating a test for a method, you will wrap it in a `describe` for that method, i.e. 
+When creating a test for a method, you will wrap it in a `describe` for that method.
+
+For example, a method named `render` would be testing in a wrapper looking like:
 
 ```javascript
 describe('render', () => {...
