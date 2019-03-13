@@ -20,13 +20,11 @@ Milestones in GitHub represent each of our sprints. Our sprint length is two wee
 ZenHub allows you to assign issues to releases. We assign every issue in our project to our only release: `Final Release` Having this release allows us to generate [our ZenHub release report](https://app.zenhub.com/workspaces/poodl-5c489dd618676310d6667d99/reports?report=release&release=5c4e2d380c48b719f602ac12). This is a chart showing how much we have completed of our full Scrum project. In Scrum we also need to define our product backlog items which we represent as ZenHub epics.
 
 ## GitHub Releases
-GitHub releases also known as tags are a way to mark specific points in the commit history. Every time we create a pull request to merge dev into master we will make a release marking that point in history. Our versioning system during a sprint will be `v<sprint number>.<release in the sprint>`
+GitHub releases also known as tags are a way to mark specific points in the commit history. Every time we create a pull request to merge dev into master we will make a release marking that point in history. 
 
-_Example:_ Our first release tag is `v0.1` marking the first release in Sprint 0.
+We use semantic versioning, follow the [instructions for producing a version number](https://semver.org/). Each release tag starts with `v` like so: `v<MAJOR>.<MINOR>.<PATCH>`.
 
-For the final release in the sprint we will increment the sprint number by 1.
-
-_Example:_ The final release of Sprint 0 will be `v1.0` marking the complete Zero Feature Release.
+See our [current releases](https://github.com/dog-house-development/poodl/releases).
 
 When making the release make a descriptive title explaining what this release is. In the description it should be clear why the release was necessary.
 
