@@ -2,7 +2,7 @@
 Our guidelines to create new feature branches, make commits to them, create pull requests, and finally merge them into dev (our default branch).
 
 ## [Project Management](Project-Management)
-Rules and information on using ZenHub for our Scrum process.
+Standards on how we manage our project. See how we use ZenHub to manage our scrum processes.
 
 ## [Back End Development Guide](Back-End-Development-Guide)
 Information on developing the back end of our project.
