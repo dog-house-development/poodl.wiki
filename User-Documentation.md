@@ -28,6 +28,12 @@ In order to see a list of registered admin accounts, you have to go to the Admin
 1.) Ensure you are logged in and on the dashboard page.<br />
 2.) Select "Admins" from the top of the list on the page.<br />
 
+**View a Specific Admin**
+to view a specific admin, you have to select them from the list on the Admins page.<br />
+1.) Ensure you are logged in and on the "View Admins" page.<br />
+2.) Select the admin you would like to see the profile of.<br />
+
+
 ### View Members
 In order to see a list of all members, you have to go to the Members page.<br />
 1.) Ensure you are logged in and on the dashboard page.<br />
@@ -35,8 +41,8 @@ In order to see a list of all members, you have to go to the Members page.<br />
 
 **View a Specific Member**
 to view a specific member, you have to select them from the list on the Members page.<br />
-1.) Ensure you are logged in and on the members page.<br />
-2.) Select "View" next to the member you would like to see the details of.<br />
+1.) Ensure you are logged in and on the "View Members page.<br />
+2.) Select the member you would like to see the profile of.<br />
 
 ### View Volunteers
 In order to see a list of volunteers, you have to go to the Volunteers page.<br />
@@ -45,9 +51,37 @@ In order to see a list of volunteers, you have to go to the Volunteers page.<br 
 
 **View a Specific Volunteer**
 to view a specific volunteer, you have to select them from the list on the Volunteers page.<br />
-1.) Ensure you are logged in and on the volunteers page.<br />
-2.) Select "View" next to the member you would like to see the details of.<br />
+1.) Ensure you are logged in and on the "View Volunteers" page.<br />
+2.) Select the member you would like to see the profile of.<br />
 
+### View Activities
+In order to see a list of activities, you have to go to the Activities page.<br />
+1.) Ensure you are logged in and on the dashboard page.<br />
+2.) Select "Activities" from the top of the list on the page.<br />
+
+**View a Specific Activity**
+Coming Soon
+
+### Register New Admin
+In order to register aa new admin, you have to go to the Register Admin page.<br />
+1.) Ensure you are logged in and on the dashboard page.<br />
+2.) Select "Admin" under "Register New" on the page.<br />
+3.) Enter a first and last name, email, password and senior center.
+4.) Select "Register" to submit.
+
+### Register New Activity
+In order to register an activity, you have to go to the Register Activity page.<br />
+1.) Ensure you are logged in and on the dashboard page.<br />
+2.) Select "Activity" under "Register New" on the page.<br />
+3.) Enter a name, description, start and end date.
+4.) Select "Add Activity" to submit.
+
+### View Activity by Day
+In order to view the activity calendar, you have to go to the Dashboard.<br />
+1.) Ensure you are logged in and on the dashboard page.<br />
+2.) Scroll to "Activities" at the bottom of the page..<br />
+3.) Navigate by day by clicking the arrows on either end of the panel.
+4.) Select an activity to view more details.
 
 #More features to come in future releases.
 
