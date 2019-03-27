@@ -4,6 +4,17 @@
 1. Using the _drop-down menu_ switch to the type of RESTApi you are testing. 
 1. Add `http://localhost:3001/api/nameOfAPI` to the _textfield_ next to the call and press _send_.
 
+##Authorization
+With the new authorizations,to test any api you have to add an authorization header.
+1. Login with http://localhost:5000/api/admins/login and any json that works currently this works: 
+{
+	"email":"pgiff@gmail.com",
+	"password":"password"
+}
+2. Copy the token field.
+3. When making a request that requires authorization, in the headers tab of postman make a key for 'Authorization'
+4. Make the value for the key: Bearer TOKEN.
+
 ## Sending a post request
 NOTE: Many example json objects for any model can be found on another page of the Wiki.
 1. Do the above then click the _body_ tab that is right below the _textfield_.
