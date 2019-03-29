@@ -1,3 +1,16 @@
+# Mocha tests
+To run the mocha tests use:
+
+```bash
+yarn test:server
+```
+
+to see the code coverage for the mocha tests use
+
+```bash
+yarn server:coverage
+```
+
 # Testing with postman
 1. Download postman at https://www.getpostman.com/
 1. Start the server with `yarn start:server` in the poodl directory
