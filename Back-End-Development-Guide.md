@@ -4,7 +4,7 @@
 1. Using the _drop-down menu_ switch to the type of RESTApi you are testing. 
 1. Add `http://localhost:3001/api/nameOfAPI` to the _textfield_ next to the call and press _send_.
 
-##Authorization
+## Authorization
 With the new authorizations,to test any api you have to add an authorization header.
 1. Login with http://localhost:5000/api/admins/login and any json that works currently this works: 
 {
