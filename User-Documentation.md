@@ -28,10 +28,21 @@ In order to see a list of registered admin accounts, you have to go to the Admin
 1.) Ensure you are logged in and on the dashboard page.<br />
 2.) Select "Admins" from the top of the list on the page.<br />
 
+**Add a New Admin**
+1.) Ensure you are logged in and on the "View Admins" page.<br />
+2.) Select the "Add Admin" button to the top right of the admins list.<br />
+
 **View a Specific Admin**
 to view a specific admin, you have to select them from the list on the Admins page.<br />
 1.) Ensure you are logged in and on the "View Admins" page.<br />
 2.) Select the admin you would like to see the profile of.<br />
+
+**Edit a Specific Admin**
+to edit a specific admin, you have to select them from the list on the Admins page.<br />
+1.) Ensure you are logged in and on the "View Admins" page.<br />
+2.) Select the admin you would like to edit.<br />
+3.) Click the "Edit" box in the top right corner of the info box you would like to edit.
+4.) Make desired edits and select "Done" to save changes.
 
 
 ### View Members
@@ -44,6 +55,13 @@ to view a specific member, you have to select them from the list on the Members 
 1.) Ensure you are logged in and on the "View Members page.<br />
 2.) Select the member you would like to see the profile of.<br />
 
+**Edit a Specific Member**
+to edit a specific member, you have to select them from the list on the Members page.<br />
+1.) Ensure you are logged in and on the "View Members" page.<br />
+2.) Select the member you would like to edit.<br />
+3.) Click the "Edit" box in the top right corner of the info box you would like to edit.
+4.) Make desired edits and select "Done" to save changes.
+
 ### View Volunteers
 In order to see a list of volunteers, you have to go to the Volunteers page.<br />
 1.) Ensure you are logged in and on the dashboard page.<br />
@@ -53,6 +71,7 @@ In order to see a list of volunteers, you have to go to the Volunteers page.<br 
 to view a specific volunteer, you have to select them from the list on the Volunteers page.<br />
 1.) Ensure you are logged in and on the "View Volunteers" page.<br />
 2.) Select the member you would like to see the profile of.<br />
+
 
 ### View Activities
 In order to see a list of activities, you have to go to the Activities page.<br />
