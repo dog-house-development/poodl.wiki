@@ -19,11 +19,15 @@ yarn server:coverage
 
 ## Authorization
 With the new authorizations,to test any api you have to add an authorization header.
-1. Login with http://localhost:5000/api/admins/login and any json that works currently this works: 
+1. Login with http://localhost:5000/api/admins/login with valid credentials in the format: 
+
+```json
 {
-	"email":"pgiff@gmail.com",
+	"email":"test@gmail.com",
 	"password":"password"
 }
+```
+
 2. Copy the token field.
 3. When making a request that requires authorization, in the headers tab of postman make a key for 'Authorization'
 4. Make the value for the key: Bearer TOKEN.
