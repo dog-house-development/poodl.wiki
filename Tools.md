@@ -1,5 +1,21 @@
 Tools that we use in our project.
 
+- [Programming](#programming)
+  - [MERN Stack](#mern-stack)
+  - [React](#react)
+  - [Redux](#redux)
+  - [Axios](#axios)
+  - [Restful API](#restful-api)
+  - [MongoDB](#mongodb)
+- [Deployment, Database, and Testing](#deployment-database-and-testing)
+  - [Heroku](#heroku)
+  - [mLab](#mlab)
+  - [Travis-CI](#travis-ci)
+- [Agile](#agile)
+  - [ZenHub](#zenhub)
+- [Communication](#communication)
+  - [Slack](#slack)
+
 # Programming
 ## MERN Stack
 MERN is our base framework for the project.

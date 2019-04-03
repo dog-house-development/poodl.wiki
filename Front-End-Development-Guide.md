@@ -1,3 +1,9 @@
+- [Testing](#testing)
+  - [Creating unit tests](#creating-unit-tests)
+  - [Running unit tests](#running-unit-tests)
+    - [Failing snapshots](#failing-snapshots)
+  - [Running tests with code coverage](#running-tests-with-code-coverage)
+
 ## Testing
 
 Once you have made changes to the front end, make sure that you add/modify the appropriate tests relating to your changes.

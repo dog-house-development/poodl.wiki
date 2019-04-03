@@ -1,5 +1,10 @@
 Welcome to the Poodl wiki!
 
+- [What is Poodl?](#what-is-poodl)
+  - [User Documentation](#user-documentation)
+  - [Developer Documentation](#developer-documentation)
+  - [Google Drive](#google-drive)
+
 # What is Poodl?
 Poodl is a web application created for Software Engineering Applications at Montana State University [(ESOF423)](http://catalog.montana.edu/coursedescriptions/esof/). This application was created to help automate processes necessary at the Belgrade Senior Center currently done on paper. The goal of Poodl is to replace expensive, complicated and robust Senior Center Management services that currently exist, providing only the necessary features needed to meet a smaller senior center's needs.
 

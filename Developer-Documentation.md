@@ -1,3 +1,10 @@
+- [Git Merging Strategy](#git-merging-strategy)
+- [Project Management](#project-management)
+- [Back End Development Guide](#back-end-development-guide)
+- [Front End Development Guide](#front-end-development-guide)
+- [Tools](#tools)
+- [Software Architecture and Design](#software-architecture-and-design)
+
 ## [Git Merging Strategy](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy)
 Our guidelines to create new feature branches, make commits to them, create pull requests, and finally merge them into dev (our default branch).
 

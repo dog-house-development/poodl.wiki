@@ -1,6 +1,16 @@
 # Testing a React Component
 
-The following guide will give you an outline of how we set up our unit tests for React Components
+The following guide will give you an outline of how we set up our unit tests for React Components.
+
+- [Testing a React Component](#testing-a-react-component)
+  - [Our testing environment](#our-testing-environment)
+  - [Creating a new test file](#creating-a-new-test-file)
+  - [Setting up the tests](#setting-up-the-tests)
+  - [Creating a new test](#creating-a-new-test)
+  - [Testing Return Value](#testing-return-value)
+  - [Testing a state change](#testing-a-state-change)
+  - [Testing on different props or application state](#testing-on-different-props-or-application-state)
+  - [Other ways to test things](#other-ways-to-test-things)
 
 ## Our testing environment
 

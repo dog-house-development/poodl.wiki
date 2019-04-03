@@ -1,10 +1,11 @@
-### Index
-* [Pull from dev](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy#pull-from-dev-branch)
-* [Branch off dev](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy#branch-off-of-dev)
-* [Commit changes](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy#commit-your-changes)
-* [Push to GitHub](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy#push-to-a-new-branch)
-* [Create a pull request](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy#create-a-pull-request)
-* [Merge pull request](https://github.com/pgiffy/poodl/wiki/Git-Merging-Strategy#merge-pull-request-into-dev)
+# Git Merging Strategy
+- [Git Merging Strategy](#git-merging-strategy)
+  - [Pull from dev branch](#pull-from-dev-branch)
+  - [Branch off of dev](#branch-off-of-dev)
+  - [Commit your changes](#commit-your-changes)
+  - [Push to a new branch](#push-to-a-new-branch)
+  - [Create a pull request](#create-a-pull-request)
+  - [Merge pull request into dev](#merge-pull-request-into-dev)
 
 ![Git merging strategy](https://i.imgur.com/s3RYYaB.png)
 

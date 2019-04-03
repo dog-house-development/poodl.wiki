@@ -1,3 +1,12 @@
+- [Mocha tests](#mocha-tests)
+- [Testing with postman](#testing-with-postman)
+	- [Authorization](#authorization)
+	- [Sending a post request](#sending-a-post-request)
+- [Writing an API](#writing-an-api)
+- [Testing an API](#testing-an-api)
+- [Connection to the front-end](#connection-to-the-front-end)
+	- [Creating new Schema](#creating-new-schema)
+
 # Mocha tests
 To run the mocha tests use:
 

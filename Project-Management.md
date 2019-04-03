@@ -9,6 +9,15 @@ For ESOF423 we are required to come up with three artifacts
 
 The following information shows how we use [ZenHub](https://www.zenhub.com/) to create those artifacts. In order to see ZenHub, you must install the chrome extension or navigate to [our repo on the ZenHub app](https://app.zenhub.com/workspaces/poodl-5c489dd618676310d6667d99/boards?repos=167115996)
 
+- [Boards](#boards)
+- [Milestones](#milestones)
+- [Releases](#releases)
+  - [ZenHub Releases](#zenhub-releases)
+  - [GitHub Releases](#github-releases)
+- [Epics](#epics)
+- [Issues](#issues)
+- [Pull Requests](#pull-requests)
+
 # Boards
 We use [our ZenHub boards](https://app.zenhub.com/workspaces/poodl-5c489dd618676310d6667d99/boards?repos=167115996) to organize our issues, epics, and pull requests so we can see what we will work on in the future, what we are working on for this sprint, and what is currently in progress. It also keeps track of what issues are ready to be reviewed, and what issues are completed.
 
