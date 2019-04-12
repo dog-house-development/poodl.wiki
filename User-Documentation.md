@@ -4,6 +4,12 @@ Documentation for you, the user. We have information on how to navigate to and u
 - [Login / Logout](#login--logout)
   - [Login](#login)
   - [Logout](#logout)
+- [Member Check In](#member-check-in)
+  - [Access Member Check In Page](#access-member-check-in-page)
+  - [Check In as a Member](#check-in-as-a-member)
+  - [Sign up for Activity](#sign-up-for-an-activity)
+  - [Remove an Activity](#remove-an-activity)
+  - [Finish Member Check In](finish-member-check-in)
 - [Dashboard](#dashboard)
   - [Go To Dashboard](#go-to-dashboard)
 - [Admins](#admins)
@@ -27,6 +33,9 @@ Documentation for you, the user. We have information on how to navigate to and u
   - [Edit an Activity](#edit-an-activity)
   - [Register New Activity](#register-new-activity)
   - [View Activity by Day](#view-activity-by-day)
+- [Reports](#reports)
+  - [View Reports](#view-reports)
+
 - [I Found a Bug! What do I do?](#i-found-a-bug-what-do-i-do)
 
 # How Can I Get to Your Website?
@@ -36,7 +45,7 @@ Our web application is currently hosted at [poodl.herokuapp.com](poodl.herokuapp
 
 ## Login
 
-In order to use poodl you must have an account and log in. If you 
+In order to use management features poodl you must have an account and log in. If you 
 
 1. Click 'LOG IN' in the top right corner of the page.
 2. Enter your account e-mail, and password in the appropriate fields of the login page.
@@ -55,6 +64,33 @@ The dashboard is the primary hub that contains available features for users.
 1. Ensure you are logged in to an account.
 2. Click the "DASHBOARD" button in the top right of the page.
 
+# Member Check-In
+
+## Access Member Check In Page
+In order to access the Member Check-In page, you must be logged in with an account on poodl.
+1. Click 'MEMBER CHECK-IN' from the navigation bar at the top of the dashboard.
+2.  Leave page open for members to access.
+
+## Check-In as a Member
+1. Type in name and select yourself from the dropdown menu that appears
+
+## Sign up for an Activity
+In order to sign up for an activity, you must have selected your member account from the Member Check-In page
+1. Check-In as member
+2. View day's activities in the "Sign up for activities happening today" panel on the right of the page.
+3. Select "Sign Up" Button on desired activity
+
+## Remove an Activity
+In order to remove for an activity, you must have selected your member account from the Member Check-In page, and be signed up for an activity that day.
+1. Check-In as member
+2. Select "Remove" on the undesired activity in the "Activities that you are signed up for today" panel on the left of the page.
+3. Alternatively, Select "Signed Up" Button on desired activity in the "Sign up for activities happening today" panel on the right of the page to undo "Sign Up" action.
+
+## Finish Member Check In
+In order to allow other members to use the check in service, you must finish your session and return to the main check in page.
+1. Finish managing activities for the day
+2. Select the "Finish" button in the bottom right of activities management page
+3. Select "Start Over" to return to the member check in page.
 # Admins
 
 ## Manage Admins
@@ -163,9 +199,9 @@ In order to see a list of activities, you have to go to the Activities page.
 4. If you decide you want to cancel the edit, press "Cancel"
 
 ## Register New Activity
-In order to register an activity, you have to go to the Register Activity page.
-1. Ensure you are logged in and on the dashboard page.
-2. Select "Activity" under "Register New" on the page.
+In order to register an activity, you have to go to the Activities list page.
+1. Ensure you are logged in and on Activities page.
+2. Select "Add Activity" from the top right of the list.
 3. Enter a name, description, start and end date.
 4. Select "Add Activity" to submit.
 
@@ -175,6 +211,15 @@ In order to view the activity calendar, you have to go to the Dashboard.
 2. Scroll to "Activities" at the bottom of the page..
 3. Navigate by day by clicking the arrows on either end of the panel.
 4. Select an activity to view more details.
+
+
+# Reports
+
+## View Reports
+In order to view the activity calendar, you have to go to the Dashboard.
+1. Ensure you are logged in and on the dashboard page.
+2. Select the "Reports" button from the dashboard options.
+3. View Report Info
 
 # I Found a Bug! What do I do?
 Is something wrong with our website? We gratefully accept any feedback that you have. Please email us your feedback at doghousedevelop@gmail.com. We look into fixing the bug as soon as possible. Include the following in your email:
