@@ -17,10 +17,8 @@ Information on developing the back end of our project.
 ## [Front End Development Guide](Front-End-Development-Guide)
 Information on developing the front end of our project.
 
-## 
-
 ## [Tools](Tools)
 The frameworks, tools, libraries, packages etc. that we use.
 
-## Software Testing, Architecture and Design
-See user testing results and our UML diagrams for our APIs and our react components in our [google drive](https://drive.google.com/open?id=1-3K-NyA1hP26xbzE3b6eYrX_69ry1fY9). We are using the MERN stack. This guides our architecture. Every one of our react components must inherit React.Component because then they can use the parent's variables such as props and the method componentDidMount(). We are planning to refactor our APIs so they use better encapsulation.
+## Software Architecture and Design
+See our UML diagrams for our APIs and our react components in our [google drive](https://drive.google.com/open?id=1-3K-NyA1hP26xbzE3b6eYrX_69ry1fY9). We are using the MERN stack. This guides our architecture. Every one of our react components must inherit React.Component because then they can use the parent's variables such as props and the method componentDidMount(). We are planning to refactor our APIs so they use better encapsulation.
