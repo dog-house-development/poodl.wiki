@@ -151,11 +151,16 @@ In order to see a list of activities, you have to go to the Activities page.
 
 ## View a Specific Activity
 
-Coming Soon
+1. Click on "Activities".
+2. Search for a specific activity in the search bar or find it in the table.
+3. Click on it and it will bring you to the activity page.
 
 ## Edit an Activity
 
-Coming Soon
+1. Go to an activity that you want to edit by following the steps above
+2. Click on the button that says "Edit".
+3. When you have finished making edits, click the button labeled "Done"
+4. If you decide you want to cancel the edit, press "Cancel"
 
 ## Register New Activity
 In order to register an activity, you have to go to the Register Activity page.
