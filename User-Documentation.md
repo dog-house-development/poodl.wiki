@@ -17,22 +17,27 @@ Documentation for you, the user. We have information on how to navigate to and u
   - [Register New Admin](#register-new-admin)
   - [View a Specific Admin](#view-a-specific-admin)
   - [Edit a Specific Admin](#edit-a-specific-admin)
+  - [Delete a Specific Admin](#delete-a-specific-admin)
 - [Members](#members)
   - [View Members](#view-members)
   - [Add a New Member](#add-a-new-member)
   - [View a Specific Member](#view-a-specific-member)
   - [Edit a Specific Member](#edit-a-specific-member)
+  - [Delete a Specific Member](#delete-a-specific-member)
   - [Check In Members](#check-in-members)
 - [Volunteers](#volunteers)
   - [View Volunteers](#view-volunteers)
   - [Add a New Volunteer](#add-a-new-volunteer)
   - [View a Specific Volunteer](#view-a-specific-volunteer)
+  - [Edit a Specific Volunteer](#edit-a-specific-volunteer)
+  - [Delete a Specific Volunteer](#delete-a-specific-volunteer)
 - [Activities](#activities)
   - [View Activities](#view-activities)
   - [View a Specific Activity](#view-a-specific-activity)
   - [Edit an Activity](#edit-an-activity)
   - [Register New Activity](#register-new-activity)
   - [View Activity by Day](#view-activity-by-day)
+  - [Delete a Specific Activity](#delete-a-specific-activity)
 - [Reports](#reports)
   - [View Reports](#view-reports)
 
@@ -115,9 +120,17 @@ To view a specific admin, you have to select them from the list on the Admins pa
 ## Edit a Specific Admin
 To edit a specific admin, you have to select them from the list on the Admins page.
 1. Ensure you are logged in and on the "Manage Admins" page.
-1. Select the admin you would like to edit.
-1. Click the "Edit" box in the top right corner of the info box you would like to edit.
-1. Make desired edits and select "Done" to save changes.
+2. Select the admin you would like to edit.
+3. Click the "Edit" box in the top right corner of the info box you would like to edit.
+4. Make desired edits and select "Done" to save changes.
+
+## Delete a Specific Admin
+To delete a specific admin, you have to select them from the list on the Admins page.
+1. Ensure you are logged in and on the "Manage Admins" page.
+2. Select the admin you would like to delete.
+3. Click the orange "Delete Admin" box in the top right corner.
+4. Confirm you'd like to delete the admin in the pop-up dialogue.
+
 
 # Members
 
@@ -130,13 +143,13 @@ In order to see a list of all members, you have to go to the Members page.
 ## Add a New Member
 
 1. Ensure you are logged in and on the "View Members" page.
-1. Select the "Add Members" button to the top right of the members list.
+2. Select the "Add Members" button to the top right of the members list.
 
 ## View a Specific Member
 
 to view a specific member, you have to select them from the list on the Members page.
 1. Ensure you are logged in and on the "View Members page.
-1. Select the member you would like to see the profile of.
+2. Select the member you would like to see the profile of.
 
 ## Edit a Specific Member
 
@@ -145,6 +158,13 @@ to edit a specific member, you have to select them from the list on the Members 
 2. Select the member you would like to edit.
 3. Click the "Edit" box in the top right corner of the info box you would like to edit.
 4. Make desired edits and select "Done" to save changes.
+
+## Delete a Specific Member
+To delete a specific member, you have to select them from the list on the Members page.
+1. Ensure you are logged in and on the "Manage Members" page.
+2. Select the member you would like to delete.
+3. Click the orange "Delete Member" box in the top right corner.
+4. Confirm you'd like to delete the member in the pop-up dialogue.
 
 ## Check In Members
 
@@ -177,6 +197,20 @@ to view a specific volunteer, you have to select them from the list on the Volun
 1. Ensure you are logged in and on the "View Volunteers" page.
 2. Select the member you would like to see the profile of.
 
+## Edit a Specific Volunteer
+To edit a specific volunteer, you have to select them from the list on the Volunteers page.
+1. Ensure you are logged in and on the "Manage Volunteers" page.
+2. Select the volunteer you would like to edit.
+3. Click the "Edit" box in the top right corner of the infobox you would like to edit.
+4. Make desired edits and select "Done" to save changes.
+
+## Delete a Specific Volunteer
+To delete a specific volunteer, you have to select them from the list on the Volunteers page.
+1. Ensure you are logged in and on the "Manage Volunteers" page.
+2. Select the volunteer you would like to delete.
+3. Click the orange "Delete Volunteer" box in the top right corner.
+4. Confirm you'd like to delete the volunteer in the pop-up dialogue.
+
 # Activities
 
 ## View Activities
@@ -204,6 +238,13 @@ In order to register an activity, you have to go to the Activities list page.
 2. Select "Add Activity" from the top right of the list.
 3. Enter a name, description, start and end date.
 4. Select "Add Activity" to submit.
+
+## Delete a Specific Activity
+To delete a specific activity, you have to select them from the list on the Admins page.
+1. Ensure you are logged in and on the "Manage Activities" page.
+2. Select the activity you would like to delete.
+3. Click the orange "Delete Activity" box in the top right corner.
+4. Confirm you'd like to delete the activity in the pop-up dialogue.
 
 ## View Activity by Day
 In order to view the activity calendar, you have to go to the Dashboard.
